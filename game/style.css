@@ -1,0 +1,38 @@
+/* Bloomstead — page shell. The game draws itself on the canvas; this file
+   only centers it on a warm dark backdrop and keeps it fitted to the window. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background: #2e2a22;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+  line-height: 0;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: none;
+  background: #f7f1e3;
+}
+
+#fallback {
+  display: none;
+  line-height: 1.5;
+  color: #f7f1e3;
+  text-align: center;
+  padding: 1rem;
+}
